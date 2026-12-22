@@ -15,7 +15,7 @@
     <div class="stage" id="drop">
       <a class="home" href="../">← Experiments</a>
       <canvas id="out" aria-label="Preview of your picture"></canvas>
-      <p class="tip" id="tip">Drag the picture to move it</p>
+      <p class="tip" id="tip">Drag the picture to choose what shows</p>
     </div>
     <aside>
       <h1>Card Shot</h1>
@@ -23,14 +23,22 @@
       <label class="pick">Choose a picture<input type="file" id="file" accept="image/*" /></label>
       <p class="err" id="err" role="alert"></p>
 
-      <div class="group"><span id="l1">Shape</span><div class="chips" id="ratio" role="group" aria-labelledby="l1"></div></div>
+      <div class="group"><span id="l0">Quick looks</span><div class="looks" id="looks" role="group" aria-labelledby="l0"></div></div>
+      <div class="group"><span id="l1">What’s it for?</span><div class="chips" id="ratio" role="group" aria-labelledby="l1"></div></div>
+      <div class="group"><span id="l3">Frame</span><div class="chips" id="frame" role="group" aria-labelledby="l3"></div></div>
       <div class="group"><span id="l2">Background</span><div class="chips swatches" id="bg" role="group" aria-labelledby="l2"></div></div>
-      <label class="slide">Zoom <input type="range" id="zoom" min="1" max="3" step="0.01" value="1" /></label>
-      <label class="slide">Space around it <input type="range" id="pad" min="0" max="18" step="0.5" value="7" /></label>
-      <label class="slide">Rounded corners <input type="range" id="round" min="0" max="6" step="0.1" value="1.6" /></label>
-      <label class="check"><input type="checkbox" id="bar" checked /> Browser bar</label>
+      <div class="pairs">
+        <label class="slide">Turn <input type="range" id="ty" min="-40" max="40" step="1" value="-22" /></label>
+        <label class="slide">Lean <input type="range" id="tx" min="-40" max="40" step="1" value="14" /></label>
+        <label class="slide">Spin <input type="range" id="tz" min="-20" max="20" step="1" value="4" /></label>
+        <label class="slide">Zoom <input type="range" id="zoom" min="1" max="3" step="0.01" value="1" /></label>
+        <label class="slide">Space around it <input type="range" id="pad" min="0" max="18" step="0.5" value="7" /></label>
+        <label class="slide">Corners <input type="range" id="round" min="0" max="6" step="0.1" value="1.6" /></label>
+      </div>
+      <label class="text">Caption <input type="text" id="caption" maxlength="70" placeholder="Optional" /></label>
+      <label class="text" id="urlRow">Address bar <input type="text" id="url" maxlength="50" value="yoursite.com" /></label>
       <label class="check"><input type="checkbox" id="shadow" checked /> Shadow</label>
-      <button type="button" id="save">Download PNG</button>
+      <div class="go"><button type="button" id="save">Download PNG</button><button type="button" id="copy">Copy picture</button></div>
       <p class="size" id="size"></p>
     </aside>
     <script type="module" src="./main.js"></script>

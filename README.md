@@ -6,13 +6,14 @@ Turn a screenshot into a neat picture for a website or post. Nothing gets upload
 
 ## How it works
 
-Drop in, paste or choose a picture. Pick a shape and a background, drag to choose which part shows, and download a PNG. A security rule in `index.html` stops the page from sending data anywhere.
+Drop in, paste or choose a picture. Start from a ready-made look, or pick a browser, phone or laptop frame, a background and a caption, and tilt it in 3D. Then download a PNG or copy it. A security rule in `index.html` stops the page from sending data anywhere.
 
 ## Files
 
-Plain HTML, CSS and JavaScript. There is nothing to install or build.
+HTML, CSS and JavaScript. There is nothing to install or build.
 
-- `main.js`: everything is drawn on one canvas by `draw()`.
+- `main.js`: the looks, frames, backgrounds and controls. Everything is drawn on one canvas.
+- `tilt.js`: draws the picture at an angle using the graphics card.
 
 ## Run it
 
@@ -26,8 +27,8 @@ This repo has no website of its own. [arthur-fox-consulting](https://github.com/
 
 ## Next
 
-This is a first version. Ideas for making it better:
+Ideas for making it better:
 
-- Phone and laptop frames
-- Several pictures at once
-- Copy straight to the clipboard
+- Several pictures in one
+- Remember your favourite look
+- Pick background colours from the picture
