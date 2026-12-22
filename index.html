@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Stops this page sending anything anywhere, so "nothing gets uploaded" is enforced by the browser -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Card Shot</title>
+    <meta name="description" content="Turn a screenshot into a neat picture for a website or post. Nothing gets uploaded." />
+    <meta name="theme-color" content="#1c1c1f" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="stage" id="drop">
+      <a class="home" href="../">← Experiments</a>
+      <canvas id="out" aria-label="Preview of your picture"></canvas>
+      <p class="tip" id="tip">Drag the picture to move it</p>
+    </div>
+    <aside>
+      <h1>Card Shot</h1>
+      <p>Drop in a screenshot, or paste one. It stays on your device.</p>
+      <label class="pick">Choose a picture<input type="file" id="file" accept="image/*" /></label>
+      <p class="err" id="err" role="alert"></p>
+
+      <div class="group"><span id="l1">Shape</span><div class="chips" id="ratio" role="group" aria-labelledby="l1"></div></div>
+      <div class="group"><span id="l2">Background</span><div class="chips swatches" id="bg" role="group" aria-labelledby="l2"></div></div>
+      <label class="slide">Zoom <input type="range" id="zoom" min="1" max="3" step="0.01" value="1" /></label>
+      <label class="slide">Space around it <input type="range" id="pad" min="0" max="18" step="0.5" value="7" /></label>
+      <label class="slide">Rounded corners <input type="range" id="round" min="0" max="6" step="0.1" value="1.6" /></label>
+      <label class="check"><input type="checkbox" id="bar" checked /> Browser bar</label>
+      <label class="check"><input type="checkbox" id="shadow" checked /> Shadow</label>
+      <button type="button" id="save">Download PNG</button>
+      <p class="size" id="size"></p>
+    </aside>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
