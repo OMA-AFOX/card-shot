@@ -2,7 +2,7 @@
 
 Turn a screenshot into a neat picture for a website or post. Nothing gets uploaded.
 
-**Try it:** https://oma-afox.github.io/arthur-fox-consulting/experiments/card-shot/
+**Try it:** https://afox.im/experiments/card-shot/
 
 ## How it works
 
